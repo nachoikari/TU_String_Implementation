@@ -8,6 +8,7 @@ private:
 public:
 	String();
 	String(const char* pString);
+	~String();
 	int getStringSize(const char* pString);
 	void copyString(const char* pString);
 	/*

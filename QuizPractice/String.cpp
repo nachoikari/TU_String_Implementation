@@ -12,6 +12,11 @@ String::String(const char* pString){
 	return;
 }
 
+String::~String(){
+	delete[] this->string;
+	this->string = nullptr;
+}
+
 int String::getStringSize(const char* pString){
 	const char* aux = pString;
 	int pSize = 0; 
